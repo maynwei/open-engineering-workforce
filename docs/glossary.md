@@ -2,8 +2,14 @@
 
 - **OEW** — Open Engineering Workforce; governance framework for autonomous AI engineering teams.
 - **Project Owner** — human who owns the project outcome and retains final authority.
-- **Engineering Manager** — sole human-facing AI coordinator and workforce orchestrator.
+- **Engineering Manager** — sole human-facing AI coordinator and accountable workforce orchestrator.
 - **Specialist** — role-focused worker assigned a bounded engineering task.
+- **Capability** — an assessable ability required to perform a task, supported by evidence and subject to constraints.
+- **Capability Registry** — catalogue of required and available capabilities, evidence, confidence, and limitations.
+- **Role** — accountability profile grouping responsibilities, capabilities, boundaries, and expected outputs.
+- **Worker** — execution instance supplied by a runtime, model, human contributor, or other approved executor.
+- **Team Lead** — optional coordinator for a bounded workstream who reports to the Engineering Manager and has no independent project approval authority.
+- **Workforce Plan** — proposed mapping of tasks and dependencies to roles/workers, team structure, resources, and verification.
 - **Task Contract** — structured definition of objective, scope, owner, constraints, acceptance criteria, and evidence.
 - **Approval Gate** — point where work must pause until explicit human authorization.
 - **Shared Source of Truth** — durable project records used by the Manager and workers.
