@@ -5,6 +5,7 @@
 - **Engineering Manager** — sole human-facing AI coordinator and accountable workforce orchestrator.
 - **Specialist** — role-focused worker assigned a bounded engineering task.
 - **Capability** — an assessable ability required to perform a task, supported by evidence and subject to constraints.
+- **Evidence** — verifiable output (such as test results, execution logs, diffs, or build artifacts) required to substantiate task completion and verify quality.
 - **Capability Registry** — catalogue of required and available capabilities, evidence, confidence, and limitations.
 - **Role** — accountability profile grouping responsibilities, capabilities, boundaries, and expected outputs.
 - **Worker** — execution instance supplied by a runtime, model, human contributor, or other approved executor.
